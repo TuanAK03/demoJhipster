@@ -75,6 +75,20 @@ out/
 /target/
 
 ######################
+# Spring Boot Config
+######################
+# Ignore sensitive configs
+src/main/resources/application.yml
+src/main/resources/application.properties
+src/main/resources/config/application-*.yml
+src/main/resources/config/application-*.properties
+
+# Optional: ignore local dev configs
+src/main/resources/config/*.yml
+src/main/resources/config/*.properties
+
+
+######################
 # Gradle
 ######################
 .gradle/
